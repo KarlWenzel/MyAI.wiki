@@ -1,7 +1,7 @@
 ## Getting Started
 
 - [Using Python](https://github.com/KarlWenzel/MyAI/wiki/Getting-Started-With-Python)
-- Using R
+- [Using R](https://github.com/KarlWenzel/MyAI/wiki/Getting-Started-With-R)
 
 ## Intro to Machine Learning (ML)
 
