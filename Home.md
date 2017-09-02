@@ -2,5 +2,5 @@
 
 ## Getting Started
 
-Using Python
-Using R
+- Using Python
+- Using R
