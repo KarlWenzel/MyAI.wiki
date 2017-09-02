@@ -8,7 +8,7 @@ Verify installation
 
 `python -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"`
 
-Set up support for isolated environments (e.g. Conda or virtualenv)
+Set up support for isolated environments (e.g. [Conda](https://conda.io/docs/) or [virtualenv](https://virtualenv.pypa.io/en/stable/))
 
 Launch jupyter (will execute local webserver which is accessible at http://localhost:8888)
 
