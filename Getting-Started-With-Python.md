@@ -1,5 +1,3 @@
-# Getting Started With Python
-
 ## Set up Python environment
 
 Install python and pip, then execute
