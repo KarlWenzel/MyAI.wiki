@@ -14,3 +14,12 @@ Machine Learning is about building systems that can learn from data.  Learning m
 ### Regarding how to generalize
 - Instance-Based Learning (search for similarity to a prototype)
 - Model-Based Learning (determine prediction)
+  - Model parameters vs. hyperparameters
+  - Minimize cost/error
+
+### ML Challenges
+- Insufficient training data
+- Nonrepresentative training data
+- Poor quality training data
+- Irrelevant features in training data
+- Overfitting / Underfitting
