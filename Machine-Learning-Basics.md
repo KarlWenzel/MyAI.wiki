@@ -17,6 +17,11 @@ Machine Learning is about building systems that can learn from data.  Learning m
   - Model parameters vs. hyperparameters
   - Minimize cost/error
 
+### Training, Validation, Testing Data
+- Test data is separated early, and is not to be used until the training model is developed
+- Validation data is split off from the training data and used iteratively during training
+  - [Cross-validation](https://en.wikipedia.org/wiki/Cross-validation_(statistics)) is a strategy where the training data is separated into groups and different training runs are made with rotating groups used for validation.
+
 ### ML Challenges
 - Insufficient training data
 - Nonrepresentative training data
