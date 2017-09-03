@@ -1,3 +1,7 @@
+## Note on Linux/Mac vs Windows 
+
+With Linux you may need to use `python3` and `pip3` instead of `python` and `pip` at the command line.  Of course, you can always edit your .bashrc file to include the necessary aliases (e.g. `alias python=python3`)
+
 ## Set up Python environment
 
 Install python and pip, then execute
