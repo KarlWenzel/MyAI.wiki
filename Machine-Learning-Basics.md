@@ -1,7 +1,9 @@
 Machine Learning is about building systems that can learn from data.  Learning means getting better at some task, given some performance measure.
 
 ### Regarding supervision
-- Supervised Learning (e.g. regression, classification)
+- Supervised Learning
+  - Regression (e.g. Linear Regression, Decision Trees, Random Forests)
+  - Classification
 - Unsupervised Learning (e.g. clustering, visualization, dimensionality reduction, association rule learning)
 - Semisupervised Learning
 - Reinforcement Learning
