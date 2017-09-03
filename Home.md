@@ -7,6 +7,15 @@
 - [List of good references](https://github.com/KarlWenzel/MyAI/wiki/ML-Reference-List)
 - [List of good data sources](https://github.com/KarlWenzel/MyAI/wiki/ML-Data-Sources)
 
-### ML Frameworks
-- [Scikit-Learn](http://scikit-learn.org/stable/)
-- [TensorFlow](https://www.tensorflow.org/)
+### Regression
+- Linear Regression
+- Decision Trees
+- Random Forests
+
+### Classification
+- Concepts
+  - Confusion Matrix (false positives, false negatives)
+  - Precision vs Recall
+  - Decision Threshold
+- Binary Classification
+  - Stochastic Gradient Descent (SGD)
