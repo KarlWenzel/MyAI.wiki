@@ -13,9 +13,8 @@
 
 - Linear Regression
 - Polynomial Regression
-- Logistic Regression
-- Softmax Regression
-- Decision Trees, Random Forests
+- Logistic Regression (binary classifier)
+- Softmax Regression (multiclass classifier)
 
 ### Classification
 - Concepts
@@ -25,3 +24,11 @@
 - Binary Classification
   - Stochastic Gradient Descent (SGD)
 - Multiclass Classification
+
+
+### Support Vector Machines (SVM)
+- Defines hard or soft margin between classes of data
+- Can be used to solve both regression and classification problems
+
+### Decision Trees, Random Forests
+- Can be used to solve both regression and classification problems
