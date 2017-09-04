@@ -8,9 +8,14 @@
 - [List of good data sources](https://github.com/KarlWenzel/MyAI/wiki/ML-Data-Sources)
 
 ### Regression
+
+[Regression Analysis](https://en.wikipedia.org/wiki/Regression_analysis) is a set of statistical processes for estimating the relationships among variables.  It may be calculated using a direct method (i.e. Closed Form), or it may be estimated using some type of iterative optimization approach (i.e. Gradient Descent)
+
 - Linear Regression
-- Decision Trees
-- Random Forests
+- Polynomial Regression
+- Logistic Regression
+- Softmax Regression
+- Decision Trees, Random Forests
 
 ### Classification
 - Concepts
@@ -19,3 +24,4 @@
   - Decision Threshold
 - Binary Classification
   - Stochastic Gradient Descent (SGD)
+- Multiclass Classification
