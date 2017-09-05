@@ -32,3 +32,13 @@
 
 ### Decision Trees, Random Forests
 - Can be used to solve both regression and classification problems
+
+### Dimension Reduction
+- See my documentation in [MyR](https://github.com/KarlWenzel/MyR/blob/master/exploring/dimensional-reduction.md)
+- Principal Component Analysis (PCA)
+  - Achieved by Singular Value Decomposition (SVD)
+- Kernel PCA (kPCA)
+  - Good for clustering
+  - Borrows idea of _feature space_ from SVM
+- Locally Linear Embedding (LLE)
+  - Manifold learning technique
