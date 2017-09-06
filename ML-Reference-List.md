@@ -10,6 +10,10 @@ https://www.coursera.org/learn/machine-learning
 
 https://www.coursera.org/learn/neural-networks
 
+https://keras.io/
+
+https://keras.rstudio.com/
+
 ## Books
 
 Aurelien Geron, _Hands-On Machine Learning with Scikit-Learn & TensorFlow_ (O'Reilly)
