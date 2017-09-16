@@ -1,3 +1,5 @@
+Machine Learning [Glossary](http://robotics.stanford.edu/~ronnyk/glossary.html)
+
 ### Getting Started
 - [Using Python](https://github.com/KarlWenzel/MyAI/wiki/Getting-Started-With-Python)
 - [Using R](https://github.com/KarlWenzel/MyAI/wiki/Getting-Started-With-R)
